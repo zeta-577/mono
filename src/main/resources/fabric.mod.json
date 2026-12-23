@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "mono",
+  "version": "${version}",
+  "name": "Mono",
+  "description": "Un monito que se sube a tu hombro.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": { "main": ["com.mono.MonoMod"], "client": ["com.mono.MonoCliente"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
